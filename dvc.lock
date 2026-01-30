@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: 84a00ce573e5c8a22bf77e0105c1865f
+      size: 1793
+    outs:
+    - path: download/acd_lotusv9.sdf.zip
+      hash: md5
+      md5: a6547102a76dbfb23071feb4c8f9dca6
+      size: 248864330
+  build:
+    cmd: python stages/02_build.py
+    deps:
+    - path: download/acd_lotusv9.sdf.zip
+      hash: md5
+      md5: a6547102a76dbfb23071feb4c8f9dca6
+      size: 248864330
+    - path: stages/02_build.py
+      hash: md5
+      md5: 76820c8f14b143046659f9acc2acb4ff
+      size: 2350
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: e125fcaa7f71ae7b2fa5a6e90f6c84d2
+      size: 213241280

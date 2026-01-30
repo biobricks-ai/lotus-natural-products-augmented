@@ -1,0 +1,39 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "@type": "dcat:Dataset",
+  "name": "lotus-natural-products-augmented",
+  "description": "LOTUS: the natural products occurrence database. This version is supplemented by predicted biological activities. Contains over 270k natural products with SMILES, metadata, and biological occurrence information.",
+  "keywords": ["natural products", "chemistry", "biology", "occurrence", "LOTUS", "metabolomics"],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateCreated": "2026-01-29",
+  "version": "1.0.0",
+  "creator": {
+    "@type": "Organization",
+    "name": "BioBricks.ai"
+  },
+  "distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "name": "data.parquet",
+      "contentUrl": "brick/data.parquet",
+      "encodingFormat": "application/x-parquet"
+    }
+  ],
+  "measurementTechnique": "Database aggregation and prediction",
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Chemical Structure"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Biological Occurrence"
+    }
+  ]
+}

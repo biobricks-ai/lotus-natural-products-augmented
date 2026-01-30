@@ -1,0 +1,13 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@type": "DataDownload",
+  "name": "LOTUS Natural Products Database (Supplemented)",
+  "url": "https://zenodo.org/records/8175939",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "Zenodo",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "Rutz, A., et al. (2022). The LOTUS initiative for open knowledge management in natural products research. eLife, 11, e70780."
+}

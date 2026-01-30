@@ -1,0 +1,95 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/",
+    "dwc": "http://rs.tdwg.org/dwc/terms/"
+  },
+  "columns": [
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string",
+      "dataType": "string"
+    },
+    {
+      "name": "inchi",
+      "@type": "cheminf:CHEMINF_000113",
+      "description": "InChI string",
+      "dataType": "string"
+    },
+    {
+      "name": "inchikey",
+      "@type": "cheminf:CHEMINF_000059",
+      "description": "InChI Key",
+      "dataType": "string"
+    },
+    {
+      "name": "exact_mass",
+      "@type": "cheminf:CHEMINF_000334",
+      "description": "Exact molecular mass",
+      "dataType": "float",
+      "unitCode": "Dalton"
+    },
+    {
+      "name": "xlogp",
+      "@type": "cheminf:CHEMINF_000251",
+      "description": "Predicted LogP",
+      "dataType": "float"
+    },
+    {
+      "name": "bio_kingdom",
+      "@type": "dwc:kingdom",
+      "description": "Biological Kingdom where the compound is found",
+      "dataType": "string"
+    },
+    {
+      "name": "bio_phylum",
+      "@type": "dwc:phylum",
+      "description": "Biological Phylum where the compound is found",
+      "dataType": "string"
+    },
+    {
+      "name": "bio_class",
+      "@type": "dwc:class",
+      "description": "Biological Class where the compound is found",
+      "dataType": "string"
+    },
+    {
+      "name": "bio_order",
+      "@type": "dwc:order",
+      "description": "Biological Order where the compound is found",
+      "dataType": "string"
+    },
+    {
+      "name": "bio_family",
+      "@type": "dwc:family",
+      "description": "Biological Family where the compound is found",
+      "dataType": "string"
+    },
+    {
+      "name": "bio_genus",
+      "@type": "dwc:genus",
+      "description": "Biological Genus where the compound is found",
+      "dataType": "string"
+    },
+    {
+      "name": "bio_species",
+      "@type": "dwc:scientificName",
+      "description": "Biological Species where the compound is found",
+      "dataType": "string"
+    },
+    {
+      "name": "npclassifier_01pathway",
+      "@type": "PropertyValue",
+      "description": "NPClassifier Pathway",
+      "dataType": "string"
+    },
+    {
+      "name": "classyfire_01kingdom",
+      "@type": "PropertyValue",
+      "description": "ClassyFire Kingdom",
+      "dataType": "string"
+    }
+  ]
+}
